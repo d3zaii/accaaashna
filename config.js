@@ -1,0 +1,1 @@
+const GROQ_KEY=''; // paste your Groq key between the quotes
